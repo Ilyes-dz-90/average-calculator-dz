@@ -1,0 +1,1305 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><meta name="theme-color" content="#17664f"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><title>حاسبة معدل الفصل الأول | الأستاذ إلياس للرياضيات</title>
+<style>
+:root{--ink:#183047;--muted:#526779;--line:#dce5e9;--accent:#17664f;--light:#e9f5ef;--navy:#173c53;--white:#fff;--warn:#83520c;--danger:#a12635;--level:#17664f}*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;background:#f1f5f5;color:var(--ink);font-family:Tahoma,Arial,sans-serif;font-size:15px;line-height:1.65}button,input,select{font:inherit}button,select{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #70bba5;outline-offset:2px}header{background:linear-gradient(120deg,#123b4e,#16634e);color:white;padding:30px 18px 28px}header .wrap{max-width:1040px;margin:auto}.brand{font-size:14px;font-weight:bold;color:#c4e8d9}h1{font-size:clamp(25px,4vw,37px);line-height:1.4;margin:8px 0}header p{margin:0;color:#e2f2ed}main{max-width:1040px;margin:auto;padding:20px 14px 36px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:16px;box-shadow:0 3px 12px #173c5308}h2{margin:0 0 5px;font-size:21px;line-height:1.5}h3{font-size:16px;margin:12px 0 5px}.muted,small{color:var(--muted)}p{margin:8px 0 12px}.step{display:inline-grid;place-items:center;width:31px;height:31px;border-radius:9px;background:var(--light);color:var(--accent);font-size:17px;margin-left:8px}.levels{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.level{border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);padding:12px 5px;font-weight:bold}.level[aria-pressed=true]{color:white;background:var(--level);border-color:var(--level)}.options{display:flex;flex-wrap:wrap;gap:9px 18px}.options label{display:flex;align-items:center;gap:7px;cursor:pointer}input[type=checkbox]{width:19px;height:19px;accent-color:var(--accent)}.notice{border-right:3px solid #d5a456;background:#fff8ec;padding:9px 12px;color:var(--warn);border-radius:6px;font-size:13px}.estimate-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:15px 0}.estimate-head label{font-weight:bold}select{border:1px solid #bccbd0;background:white;color:var(--ink);border-radius:8px;padding:9px;max-width:100%}.criteria{display:grid;gap:8px}.criterion{display:grid;grid-template-columns:minmax(0,1fr) 94px;gap:12px;align-items:center;border-bottom:1px solid #edf1f3;padding:6px 0 10px}.criterion label{font-weight:bold}.mark{width:100%;min-width:0;border:1px solid #bccbd0;border-radius:7px;padding:9px 4px;text-align:center;direction:ltr;background:white;color:var(--ink);font-variant-numeric:tabular-nums;font-size:16px}.mark[aria-invalid=true]{border:2px solid var(--danger);background:#fff3f3}.scorebox{margin:14px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--light);border-radius:12px;padding:14px;color:var(--accent)}.score{font-weight:bold;font-size:30px;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums;white-space:nowrap}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--accent);background:var(--accent);color:white;border-radius:9px;padding:10px 15px;font-weight:bold}.btn.secondary{background:white;color:var(--accent)}.btn:disabled{cursor:not-allowed;opacity:.45}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{padding:8px 4px;text-align:center;border-bottom:1px solid var(--line)}th{background:#edf3f5;font-size:12px;line-height:1.4}th:first-child,td:first-child{text-align:right;width:24%}th:nth-child(2){width:8%}th:nth-child(n+6){width:10%}.subject{font-weight:bold;display:block;line-height:1.5}.est-link{font-size:11px;border:0;background:none;color:var(--accent);text-decoration:underline;padding:3px 0}.est-tag{display:block;color:var(--warn);font-size:11px}.numeric{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}.coeff{font-weight:bold;color:#526779}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:16px 0}.stat{background:#f4f7f8;padding:10px;border-radius:9px;text-align:center;font-size:13px}.stat strong{display:block;font-size:21px;direction:ltr;unicode-bidi:isolate}.result{background:var(--navy);color:white;padding:21px;border-radius:12px;text-align:center;margin:12px 0}.result .score{font-size:42px;display:block;margin:4px 0}.result p{margin:0;color:#dce8ec;font-size:13px}.error{color:var(--danger);font-size:13px;min-height:1.4em;margin:5px 0}.formula{direction:ltr;unicode-bidi:isolate;display:inline-block;font-weight:bold}details{margin-top:14px}summary{cursor:pointer;font-weight:bold;color:var(--accent)}footer{text-align:center;color:var(--muted);font-size:12px;padding:0 10px 25px}.jump{display:inline-block;margin-top:12px;color:white;font-size:13px}.mobile-label{display:none}
+@media(max-width:700px){main{padding:12px 9px 24px}.panel{padding:15px 11px;border-radius:12px}header{padding:22px 14px}.levels{grid-template-columns:repeat(2,1fr)}.table-wrap{overflow:visible}table,tbody{display:block}thead{display:none}tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;border:1px solid var(--line);border-radius:10px;padding:10px;margin:9px 0}td,td:first-child{width:auto;border:0;padding:0;text-align:center}td:first-child{grid-column:span 2;text-align:right}td:nth-child(2){text-align:left}.mobile-label{display:block;color:var(--muted);font-size:11px}.est-link{padding:5px 0}.subject{font-size:14px}.mark{padding:9px 2px}.summary{gap:5px}.stat{padding:8px 3px;font-size:11px}.stat strong{font-size:18px}.criterion{grid-template-columns:minmax(0,1fr) 78px}.score{font-size:25px}.actions .btn{flex:1;min-width:120px}}
+@media print{body{background:white;font-size:11px}header{padding:8px;background:white;color:black}header p,.brand{color:black}h1{font-size:20px}main{padding:0;max-width:none}.panel{box-shadow:none;border:none;padding:5px;margin:0}.no-print,#estimate,#setup,footer,details,.est-link,.error,.mobile-label{display:none!important}table{display:table!important;table-layout:fixed}thead{display:table-header-group!important}tbody{display:table-row-group!important}tr{display:table-row!important;border:0}td,th{display:table-cell!important;border-bottom:1px solid #ccc;padding:4px 2px}.mark{border:0;padding:0;font-size:11px}.result{background:white;color:black;border:1px solid #888;padding:6px}.result p{color:black}.result .score{font-size:24px}.summary{margin:5px 0}.stat{padding:4px}.notice{background:white}.est-tag{font-size:9px}h2{font-size:16px}}
+
+header{background:linear-gradient(120deg,#183047,var(--level))}.level{border-top:4px solid var(--own);padding:10px 5px}.level[aria-pressed=true]{background:var(--own);border-color:var(--own)}.good{color:#167045;font-weight:bold}.bad{color:#b02536;font-weight:bold}.help{background:white;color:var(--accent);border:1px solid #b7cbc3;border-radius:50%;width:28px;height:28px;margin-right:6px;font-weight:bold;cursor:pointer}.criterion-help{grid-column:1/-1;background:#f1f6f5;padding:8px 10px;border-radius:8px;color:var(--muted);font-size:13px}.missing{background:#fff8ec;color:#83520c;border-radius:8px;padding:10px 12px;font-size:13px}.rank-list{display:grid;gap:8px;padding:0;list-style:none}.rank-item{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px}.bar{grid-column:1/-1;height:7px;background:#e9edf0;border-radius:5px;overflow:hidden}.bar>span{display:block;height:100%;background:var(--accent);border-radius:5px}.rank-item .bar>span.low{background:#b02536}.sharelinks{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sharelinks a{display:inline-block;text-decoration:none}.qr{width:144px;height:144px;image-rendering:pixelated;display:block;margin:10px auto}.print-watermark{display:none}.level-name{font-weight:bold;color:var(--level)}.result{background:var(--level)}.result .score.good{color:#dbffe8}.result .score.bad{color:#ffdddd}.btn{min-height:44px}.mark{min-height:44px}.report-note{font-size:12px;color:var(--muted)}
+@media(max-width:700px){.mark{min-height:46px;font-size:17px}.panel{padding:14px 10px}.criterion{grid-template-columns:minmax(0,1fr) 80px}.actions .btn{min-width:135px}.sharelinks .btn{flex:1;text-align:center}.levels .level{min-height:49px}.rank-item{font-size:13px}}
+@media print{.print-watermark{display:block;position:fixed;top:48%;left:10%;right:10%;text-align:center;transform:rotate(-28deg);color:#d4d4d4;font-size:36px;z-index:1;pointer-events:none;opacity:.6}.mark{min-height:0}.rank-list{display:none}.result .score.good,.result .score.bad{color:black}.missing,#sharePanel{display:none!important}}
+</style>
+</head><body>
+<header><div class="wrap"><div class="brand">الأستاذ إلياس للرياضيات</div><h1>حاسبة معدل الفصل الأول</h1><p>التعليم المتوسط · السنة الدراسية <bdi>2026/2027</bdi></p><a class="jump" href="#grades">انتقل مباشرة إلى حساب المعدل ↓</a></div></header>
+<main>
+<section class="panel" id="setup"><h2>اختر المستوى الدراسي</h2><p class="muted">تُحدَّد المعاملات تلقائيًا حسب المستوى والمواد المدروسة.</p><div class="levels" id="levels"></div><h3>المواد الإضافية أو الاختيارية</h3><div class="options" id="options"></div><p class="muted" style="font-size:12px">أزل التحديد عن المادة التي لا تدرسها أو التي أنت معفى منها فقط.</p></section>
+<section class="panel" id="estimate"><h2><span class="step">1</span>تقدير علامة تقييم النشاطات</h2><p class="muted">إن كنت تعرف العلامة التي منحها لك الأستاذ، يمكنك الانتقال مباشرة إلى الجدول وإدخالها. وإلا فاستعمل هذه الأداة التقديرية لكل مادة على حدة.</p><div class="estimate-head"><label for="target">المادة:</label><select id="target"></select></div><div class="notice">سلم تقديري مقترح من الأستاذ إلياس، وليس سلمًا وزاريًا إلزاميًا. معيار الأدوات الهندسية خاص بالرياضيات؛ في المواد الأخرى يُقصد به أدوات المادة والكتاب المدرسي.</div><div id="criteria" class="criteria"></div><div class="error" id="estimateError" aria-live="polite"></div><div class="scorebox"><div><b>علامة تقييم النشاطات التقديرية</b><br><small>مجموع العلامات الخمس</small></div><output class="score" id="estimateTotal">— / 20</output></div><div class="actions"><button class="btn" id="transfer" disabled>اعتماد العلامة للمادة المختارة</button><button class="btn secondary" id="transferAll" disabled>تطبيق العلامة على جميع المواد</button><button class="btn secondary" id="clearEstimate">مسح التقدير</button></div><p id="transferStatus" class="muted" aria-live="polite"></p></section>
+<section class="panel" id="grades"><h2><span class="step">2</span>حساب المعدل الفصلي العام</h2><p id="selectedLevel" class="muted"></p><p class="muted no-print">أدخل تقييم النشاطات والفرض والاختبار من 20. العلامات المقبولة بمضاعفات 0.25 فقط. المعدلات الناتجة تُحسب تلقائيًا ولا تُقرَّب أثناء الحساب.</p><div class="table-wrap"><table aria-label="جدول علامات المواد"><thead><tr><th>المادة</th><th>المعامل</th><th>تقييم النشاطات</th><th>الفرض</th><th>الاختبار</th><th>التقييم المستمر</th><th>معدل المادة</th><th>المعدل × المعامل</th></tr></thead><tbody id="rows"></tbody></table></div><div class="error" id="gradeError" aria-live="polite"></div><div class="missing no-print" id="missing" hidden></div><div class="summary"><div class="stat">مجموع المعاملات<strong id="coeffTotal">—</strong></div><div class="stat">المجموع الموزون<strong id="weightedTotal">—</strong></div><div class="stat">المواد المكتملة<strong id="progress">—</strong></div></div><div class="result" aria-live="polite"><div id="resultLabel">المعدل الفصلي العام</div><output id="average" class="score">— / 20</output><p id="resultHint">أكمل جميع العلامات لإظهار النتيجة.</p></div><div class="actions no-print"><button id="calculate" class="btn">حساب المعدل</button><button id="jpg" class="btn secondary" disabled>تحميل كشف النقاط JPG</button><button id="print" class="btn secondary" disabled>طباعة النتائج</button><button id="reset" class="btn secondary">مسح العلامات</button></div><div id="rankReport" class="no-print" hidden><h3>ترتيب المواد حسب المعدل</h3><p class="report-note">ترتيب تنازلي لأغراض المراجعة، دون تغيير ترتيب الجدول.</p><ol class="rank-list" id="ranking"></ol></div><details><summary>كيف يُحسب المعدل؟</summary><p>معدل التقييم المستمر = (تقييم النشاطات + الفرض) ÷ 2.</p><p>معدل المادة = (معدل التقييم المستمر + ضعف الاختبار) ÷ 3.</p><p>الصيغة المكافئة: <span class="formula">(C + F + 4 × E) / 6</span>، حيث C تقييم النشاطات وF الفرض وE الاختبار.</p><p>المعدل الفصلي = مجموع (معدل كل مادة × معاملها) ÷ مجموع معاملات المواد المدروسة.</p></details><p class="notice">نسخة تجريبية 1.1 · 15 ديسمبر 2026. طريقة الحساب وفق الصفحة الوزارية المرفقة؛ المنشور 522 بتاريخ 24 أكتوبر 2026 بحسب المصادر الصحفية. المعاملات وفق جدول الأستاذ المرفق، في انتظار مطابقتها بالملحق الوزاري للمراسلة 470 بتاريخ 19 سبتمبر 2026، خصوصًا معامل العربية للأولى متوسط (2 مؤقتًا). النتائج تقديرية وليست كشف نقاط رسميًا. <a href="https://eddirasa.com/ens-cm/1am/average/" target="_blank" rel="noopener">مرجع مساعد لطريقة الحساب</a>.</p></section>
+<section class="panel no-print" id="sharePanel"><h2>مشاركة الحاسبة وتثبيتها</h2><p id="shareStatus" class="muted">تتوفر مشاركة الرابط ورمز QR بعد الاستضافة على عنوان ويب عام.</p><div class="sharelinks"><button class="btn secondary" id="copyLink" disabled>نسخ رابط الحاسبة</button><a class="btn secondary" id="waShare" hidden target="_blank" rel="noopener">واتساب</a><a class="btn secondary" id="fbShare" hidden target="_blank" rel="noopener">مشاركة على فيسبوك</a><a class="btn secondary" href="https://www.facebook.com/share/19gDukfcEr/" target="_blank" rel="noopener">صفحة الأستاذ على فيسبوك</a><button class="btn secondary" id="install" hidden>تثبيت الحاسبة</button></div><p id="installHint" class="muted">يمكن التثبيت بعد الاستضافة الآمنة، حسب المتصفح. على iPhone: Safari ← مشاركة ← إضافة إلى الشاشة الرئيسية.</p><canvas id="qr" class="qr" hidden aria-label="رمز QR لرابط الحاسبة"></canvas></section><div class="print-watermark">الأستاذ إلياس للرياضيات</div></main><footer>الأستاذ إلياس للرياضيات · حاسبة مجانية دون تسجيل · تُحسب العلامات داخل جهازك ولا تُرسل أو تُخزَّن.</footer>
+<script>
+'use strict';
+const subjects=[['ar','اللغة العربية',[2,3,3,5]],['am','اللغة الأمازيغية',[2,2,2,2],true,false],['fr','اللغة الفرنسية',[1,2,2,3]],['en','اللغة الإنجليزية',[1,2,2,3]],['math','الرياضيات',[2,3,3,4]],['science','علوم الطبيعة والحياة',[1,2,2,2]],['physics','العلوم الفيزيائية والتكنولوجيا',[1,2,2,2]],['history','التاريخ والجغرافيا',[2,2,2,3]],['islam','التربية الإسلامية',[1,1,1,2]],['civics','التربية المدنية',[1,1,1,1]],['art','التربية التشكيلية أو الموسيقية',[1,1,1,1],true,true],['sport','التربية البدنية والرياضية',[1,1,1,1],true,true],['it','المعلوماتية',[1,1,1,1],true,true]];
+const criteria=[['الكراس',5],['إحضار الأدوات الهندسية والكتاب المدرسي',3],['السلوك والانضباط',4],['المشاركة المناسبة وغير الفوضوية',3],['الوظائف والواجبات المنزلية',5]];
+const levels=['الأولى متوسط','الثانية متوسط','الثالثة متوسط','الرابعة متوسط'];
+const colors=['#78519c','#925b29','#217547','#245f9e'];
+const explanations=['اكتمال الدروس والتمارين، تنظيم الكراس، وضوح الكتابة والعناية به.','إحضار الكتاب المدرسي والأدوات الهندسية للرياضيات، أو الأدوات المطلوبة في المادة الأخرى.','احترام الأستاذ والزملاء والنظام الداخلي، الحضور واحترام توقيت الحصة.','المشاركة المفيدة واحترام دور الآخرين، دون مقاطعة أو فوضى.','إنجاز الوظائف والواجبات المنزلية المطلوبة بانتظام وبمجهود شخصي.'];
+const $=id=>document.getElementById(id); let level=1,target='math';
+const states=Array.from({length:4},()=>({marks:Object.fromEntries(subjects.map(s=>[s[0],['','','']])), estimated:{},drafts:{},included:Object.fromEntries(subjects.filter(s=>s[3]).map(s=>[s[0],s[4]]))}));
+const state=()=>states[level-1]; const active=()=>subjects.filter(s=>!s[3]||state().included[s[0]]);
+function normalize(x){return String(x).trim().replace(/[٠-٩]/g,c=>String(c.charCodeAt(0)-1632)).replace(/[۰-۹]/g,c=>String(c.charCodeAt(0)-1776)).replace(/[،,٫]/g,'.');}
+function parseMark(x,max=20){const t=normalize(x);if(t==='')return null;if(!/^(?:\d+(?:\.\d{1,2})?|\.\d{1,2})$/.test(t))return NaN;const n=Number(t);return n>=0&&n<=max&&Number.isInteger(n*4)?n:NaN;}
+const fmt=x=>Number.isFinite(x)?x.toFixed(2):'—';
+function makeMark(value,label,max,onInput){const el=document.createElement('input');el.type='text';el.inputMode='decimal';el.autocomplete='off';el.className='mark';el.placeholder='—';el.value=value;el.setAttribute('aria-label',label+' من '+max);const next=()=>{const scope=el.closest('#criteria')||el.closest('#rows');if(!scope)return;const fields=[...scope.querySelectorAll('input.mark')];const following=fields[fields.indexOf(el)+1];if(following){following.focus();following.select()}};el.addEventListener('input',()=>{onInput(el.value);validate(el,max);if(/\.\d{2}$/.test(normalize(el.value))&&Number.isFinite(parseMark(el.value,max)))next()});el.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&Number.isFinite(parseMark(el.value,max))){ev.preventDefault();next()}});el.addEventListener('blur',()=>{const n=parseMark(el.value,max);if(Number.isFinite(n)){el.value=fmt(n)}validate(el,max)});validate(el,max);return el;}
+function validate(el,max){const bad=Number.isNaN(parseMark(el.value,max));el.setAttribute('aria-invalid',String(bad));el.title=bad?'أدخل علامة من 0 إلى '+max+' بمضاعفات 0.25':'';}
+function renderSetup(){document.documentElement.style.setProperty('--level',colors[level-1]); $('levels').replaceChildren();levels.forEach((l,i)=>{const b=document.createElement('button');b.className='level';b.style.setProperty('--own',colors[i]);b.textContent=l;b.setAttribute('aria-pressed',String(level===i+1));b.onclick=()=>{level=i+1;renderAll()};$('levels').append(b)});$('options').replaceChildren();subjects.filter(s=>s[3]).forEach(s=>{const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.checked=state().included[s[0]];c.onchange=()=>{state().included[s[0]]=c.checked;renderAll()};l.append(c,document.createTextNode(s[1]));$('options').append(l)});}
+function renderTarget(){if(!active().some(s=>s[0]===target))target='math';$('target').replaceChildren(...active().map(s=>new Option(s[1],s[0])));$('target').value=target;renderCriteria();}
+function draft(){return state().drafts[target]??=(criteria.map(()=>''));}
+function renderCriteria(){$('criteria').replaceChildren();criteria.forEach(([label,max],i)=>{const row=document.createElement('div');row.className='criterion';const lab=document.createElement('label');lab.htmlFor='criterion-'+i;lab.textContent=(i===1&&target!=='math'?'إحضار أدوات المادة والكتاب المدرسي':label)+' (من '+max+')';const inp=makeMark(draft()[i],label,max,v=>{draft()[i]=v;updateEstimate();$('transferStatus').textContent=''});inp.id='criterion-'+i;const help=document.createElement('button');help.className='help';help.type='button';help.textContent='؟';help.setAttribute('aria-label','شرح '+label);help.setAttribute('aria-expanded','false');const note=document.createElement('div');note.className='criterion-help';note.hidden=true;note.textContent=explanations[i];help.onclick=()=>{note.hidden=!note.hidden;help.setAttribute('aria-expanded',String(!note.hidden))};const labelWrap=document.createElement('div');labelWrap.append(lab,help);row.append(labelWrap,inp,note);$('criteria').append(row)});$('transferStatus').textContent='';updateEstimate();}
+function estimateValues(){return draft().map((x,i)=>parseMark(x,criteria[i][1]));}
+function updateEstimate(){const v=estimateValues(),ok=v.every(Number.isFinite);$('estimateTotal').textContent=ok?fmt(v.reduce((a,b)=>a+b,0))+' / 20':'— / 20';$('transfer').disabled=!ok;$('transferAll').disabled=!ok;$('estimateError').textContent=v.some(Number.isNaN)?'تحقق من العلامات: من صفر إلى الحد الأقصى لكل معيار، بمضاعفات 0.25.':'';}
+$('target').onchange=()=>{target=$('target').value;renderCriteria()};$('clearEstimate').onclick=()=>{state().drafts[target]=criteria.map(()=>'');renderCriteria()};
+$('transfer').onclick=()=>{const v=estimateValues();if(!v.every(Number.isFinite))return;const value=v.reduce((a,b)=>a+b,0);state().marks[target][0]=fmt(value);state().estimated[target]=true;renderRows();$('transferStatus').textContent='تم اعتماد '+fmt(value)+' في مادة '+subjects.find(s=>s[0]===target)[1]+'. يمكنك متابعة إدخال الفرض والاختبار.';};
+$('transferAll').onclick=()=>{const v=estimateValues();if(!v.every(Number.isFinite))return;if(!confirm('تطبيق التقدير على جميع المواد المدروسة؟ سيستبدل علامات تقييم النشاطات المدخلة، ولن يغيّر الفرض أو الاختبار.'))return;const value=fmt(v.reduce((a,b)=>a+b,0));for(const [id] of active()){state().marks[id][0]=value;state().estimated[id]=true;state().drafts[id]=[...draft()]}renderRows();$('transferStatus').textContent='تم تطبيق العلامة التقديرية '+value+' على جميع المواد المدروسة.'};
+function cell(row,child,label){const td=document.createElement('td');if(label){const cap=document.createElement('span');cap.className='mobile-label';cap.textContent=label;td.append(cap)}td.append(child);row.append(td);return td;}
+function span(text,cls=''){const el=document.createElement('span');el.textContent=text;el.className=cls;return el;}
+function renderRows(){ $('selectedLevel').textContent='السنة '+levels[level-1]+' · الفصل الأول';$('rows').replaceChildren();active().forEach(([id,name,ks])=>{const tr=document.createElement('tr');tr.dataset.subject=id;const label=document.createElement('div');label.append(span(name,'subject'));const b=document.createElement('button');b.type='button';b.className='est-link';b.textContent='تقدير النشاطات';b.onclick=()=>{target=id;renderTarget();$('estimate').scrollIntoView({behavior:'smooth'});$('target').focus({preventScroll:true})};label.append(b);cell(tr,label);cell(tr,span(ks[level-1],'coeff'),'المعامل');['تقييم النشاطات','الفرض','الاختبار'].forEach((l,j)=>{const inp=makeMark(state().marks[id][j],name+' – '+l,20,v=>{state().marks[id][j]=v;if(j===0)state().estimated[id]=false;updateResults()});
+const wrap=document.createElement('div');wrap.append(inp);if(j===0){const tag=span('تقديرية','est-tag');tag.dataset.estimateTag=id;wrap.append(tag)}cell(tr,wrap,l)});['التقييم المستمر','معدل المادة','المعدل × المعامل'].forEach((l,i)=>{const out=span('—','numeric');out.id='out-'+id+'-'+i;cell(tr,out,l)});$('rows').append(tr)});updateResults();}
+function subjectResult(marks,k){const [c,f,e]=marks.map(x=>parseMark(x));const t=Number.isFinite(c)&&Number.isFinite(f)?(c+f)/2:null;const m=t!==null&&Number.isFinite(e)?(c+f+4*e)/6:null;return {t,m,w:m===null?null:m*k};}
+function updateResults(){let totalK=0,weighted=0,done=0,hasEstimate=false,bad=false;const incomplete=[],rank=[];const rows=active();for(const [id,,ks] of rows){const k=ks[level-1],marks=state().marks[id],r=subjectResult(marks,k);totalK+=k;bad ||= marks.some(x=>Number.isNaN(parseMark(x)));hasEstimate ||= !!state().estimated[id];const tag=document.querySelector('[data-estimate-tag="'+id+'"]');if(tag)tag.hidden=!state().estimated[id];[r.t,r.m,r.w].forEach((v,i)=>{const el=$('out-'+id+'-'+i);el.textContent=v===null?'—':fmt(v);if(i<2){el.classList.toggle('good',v!==null&&v>=10);el.classList.toggle('bad',v!==null&&v<10)}});const name=subjects.find(s=>s[0]===id)[1];if(r.m!==null){weighted+=r.w;done++;rank.push({name,m:r.m})}else{incomplete.push(name+' ('+marks.map((x,i)=>Number.isFinite(parseMark(x))?'':['النشاطات','الفرض','الاختبار'][i]).filter(Boolean).join('، ')+')')}}
+const complete=done===rows.length;$('coeffTotal').textContent=totalK;$('weightedTotal').textContent=complete?fmt(weighted):'—';$('progress').textContent=done+' / '+rows.length;$('average').textContent=complete?fmt(weighted/totalK)+' / 20':'— / 20';$('resultLabel').textContent=hasEstimate?'المعدل الفصلي العام التقديري':'المعدل الفصلي العام';$('resultHint').textContent=complete?(hasEstimate?'يتضمن علامة نشاطات تقديرية واحدة على الأقل.':'نتيجة حسابية حسب العلامات المدخلة والمعاملات التجريبية.'):'أكمل علامات '+(rows.length-done)+' مادة لإظهار النتيجة.';$('gradeError').textContent=bad?'توجد علامات غير صالحة. أدخل من 0 إلى 20 بمضاعفات 0.25 فقط.':'';$('print').disabled=!complete;$('jpg').disabled=!complete;$('missing').hidden=complete;$('missing').textContent=complete?'':'العلامات الناقصة أو غير الصالحة: '+incomplete.join('؛ ');$('average').classList.toggle('good',complete&&weighted/totalK>=10);$('average').classList.toggle('bad',complete&&weighted/totalK<10);$('rankReport').hidden=!complete;$('ranking').replaceChildren();if(complete){rank.sort((a,b)=>b.m-a.m).forEach((a,i)=>{const li=document.createElement('li');li.className='rank-item';li.append(span((i+1)+' — '+a.name),span(fmt(a.m),a.m>=10?'good numeric':'bad numeric'));const bar=document.createElement('div');bar.className='bar';const fill=document.createElement('span');fill.style.width=(a.m*5)+'%';if(a.m<10)fill.className='low';bar.append(fill);li.append(bar);$('ranking').append(li)})}return complete;}
+function renderAll(){renderSetup();renderTarget();renderRows();}
+$('calculate').onclick=()=>{updateResults();$('average').scrollIntoView({behavior:'smooth',block:'center'})};$('print').onclick=()=>{if(updateResults())window.print()};$('reset').onclick=()=>{if(!confirm('هل تريد مسح جميع علامات المستوى الحالي وتقديراته؟'))return;state().marks=Object.fromEntries(subjects.map(s=>[s[0],['','','']]));state().estimated={};state().drafts={};renderAll()};renderAll();
+$('jpg').onclick=()=>{if(!updateResults())return;const rows=active();const W=1800,H=460+rows.length*77,cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d');c.fillStyle='#ffffff';c.fillRect(0,0,W,H);c.textBaseline='middle';function txt(t,x,y,size=28,color='#183047',align='center',bold=false){c.font=(bold?'bold ':'')+size+'px Tahoma, Arial, sans-serif';c.fillStyle=color;c.textAlign=align;c.direction='rtl';c.fillText(String(t),x,y)}c.fillStyle=colors[level-1];c.fillRect(0,0,W,155);txt('الأستاذ إلياس للرياضيات',W/2,48,42,'#ffffff','center',true);txt('كشف نقاط تقديري — الفصل الأول 2026/2027',W/2,103,32,'#ffffff');txt('السنة '+levels[level-1],W/2,192,34,colors[level-1],'center',true);const widths=[450,115,175,145,155,215,190,235],names=['المادة','المعامل','النشاطات','الفرض','الاختبار','التقييم المستمر','معدل المادة','المعدل × المعامل'];let x=(W+widths.reduce((a,b)=>a+b,0))/2;const centers=widths.map(w=>{const center=x-w/2;x-=w;return center});c.fillStyle='#e8f0f3';c.fillRect(20,230,W-40,70);names.forEach((n,i)=>txt(n,centers[i],265,24,'#183047','center',true));let weighted=0,kSum=0;rows.forEach(([id,name,ks],i)=>{const y=300+i*77,k=ks[level-1],m=state().marks[id],r=subjectResult(m,k);weighted+=r.w;kSum+=k;c.fillStyle=i%2?'#f2f6f7':'#ffffff';c.fillRect(20,y,W-40,77);const vals=[name+(state().estimated[id]?' *':''),k,...m.map(v=>fmt(parseMark(v))),fmt(r.t),fmt(r.m),fmt(r.w)];vals.forEach((v,j)=>txt(v,centers[j],y+38,j===0?27:29,j===6?(r.m>=10?'#167045':'#b02536'):'#183047','center',j===6));});let y=300+rows.length*77;c.fillStyle=colors[level-1];c.fillRect(20,y+8,W-40,70);txt('المعدل الفصلي: '+ '\u2066'+fmt(weighted/kSum)+' / 20\u2069     |     مجموع المعاملات: '+kSum+'     |     المجموع الموزون: '+fmt(weighted),W/2,y+43,31,'#ffffff','center',true);txt('نتيجة تقديرية غير رسمية — معاملات مؤقتة إلى حين التحقق الوزاري — * نشاطات تقديرية',W/2,y+109,25,'#526779');c.save();c.translate(W/2,H/2);c.rotate(-Math.PI/7);c.globalAlpha=.09;txt('الأستاذ إلياس للرياضيات',0,0,105,'#173c53','center',true);c.restore();cv.toBlob(blob=>{if(!blob)return;const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='كشف-نقاط-تقديري-'+level+'-2026-2027.jpg';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000)},'image/jpeg',.96)};
+</script><script>/* QRCode for JavaScript, copyright 2009 Kazuhiko Arase, MIT license. Bundled local copy. */
+(function(){const modules={"./QR8bitByte":function(require,module,exports){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},"./QRBitBuffer":function(require,module,exports){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},"./QRErrorCorrectLevel":function(require,module,exports){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},"./QRMaskPattern":function(require,module,exports){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},"./QRMath":function(require,module,exports){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},"./QRMode":function(require,module,exports){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},"./QRPolynomial":function(require,module,exports){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},"./QRRSBlock":function(require,module,exports){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},"./QRUtil":function(require,module,exports){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+},"./index":function(require,module,exports){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+}}, cache={};function req(n){n=n.replace(/\.js$/,'');if(cache[n])return cache[n].exports;const m={exports:{}};cache[n]=m;modules[n](req,m,m.exports);return m.exports}window.LocalQR=req('./index')})();
+</script><script>
+const hosted=location.protocol==='https:'&&!/^(localhost|127\.0\.0\.1)$/.test(location.hostname);if(hosted){const u=new URL(location.href);u.search='';u.hash='';const url=u.href;$('shareStatus').textContent='شارك رابط الحاسبة فقط؛ لا تُشارك العلامات المدخلة.';$('copyLink').disabled=false;$('copyLink').onclick=async()=>{try{await navigator.clipboard.writeText(url);$('shareStatus').textContent='تم نسخ الرابط.'}catch{prompt('انسخ الرابط:',url)}};$('waShare').href='https://wa.me/?text='+encodeURIComponent('حاسبة معدل الفصل الأول — الأستاذ إلياس للرياضيات '+url);$('fbShare').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);$('waShare').hidden=$('fbShare').hidden=false;try{const q=new LocalQR(-1,1);q.addData(url);q.make();const n=q.getModuleCount(),s=6,cv=$('qr');cv.width=cv.height=(n+8)*s;const c=cv.getContext('2d');c.fillStyle='white';c.fillRect(0,0,cv.width,cv.height);c.fillStyle='black';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))c.fillRect((x+4)*s,(y+4)*s,s,s);cv.hidden=false}catch(e){$('shareStatus').textContent+=' تعذر إنشاء رمز QR.'}}
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});let installEvent;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvent=e;$('install').hidden=false;$('installHint').textContent='يمكن تثبيت الحاسبة واستعمالها دون اتصال بعد تحميلها أول مرة.'});$('install').onclick=async()=>{if(!installEvent)return;await installEvent.prompt();installEvent=null;$('install').hidden=true};window.addEventListener('appinstalled',()=>{$('install').hidden=true;$('installHint').textContent='تم تثبيت الحاسبة.'});
+</script></body></html>
